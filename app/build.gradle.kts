@@ -16,10 +16,10 @@ plugins {
 val customApiBaseUrl = (findProperty("hris.apiBaseUrl") as String?)?.trim()
 val releaseApiBaseUrl = if (!customApiBaseUrl.isNullOrEmpty()) customApiBaseUrl else "https://api.albahjah.or.id"
 val debugApiBaseUrl = if (!customApiBaseUrl.isNullOrEmpty()) customApiBaseUrl else "https://api.albahjah.net"
-val releaseVersionName = (findProperty("hris.versionName") as String?) ?: "1.0.0"
+val releaseVersionName = (findProperty("hris.versionName") as String?) ?: "1.0.1"
 val releaseVersionCode = (findProperty("hris.versionCode") as String?)?.let {
     requireNotNull(it.toIntOrNull()) { "hris.versionCode harus berupa bilangan bulat" }
-} ?: 1000000
+} ?: 1000001
 val playCloudProjectNumber = (findProperty("hris.playCloudProjectNumber") as String?)?.let {
     requireNotNull(it.toLongOrNull()) { "hris.playCloudProjectNumber harus berupa bilangan bulat" }
 } ?: 0L
