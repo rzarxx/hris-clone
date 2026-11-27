@@ -258,6 +258,7 @@ fun BoxScope.AnnouncementPopupContent(
 }
 
 /** Pop-up pengumuman yang terhubung ke server; [onClose] dipanggil setelah dibaca atau ditunda. */
+@OptIn(ExperimentalSharedTransitionApi::class)
 @Composable
 fun BoxScope.AnnouncementPopup(
     controller: AnnouncementsController,

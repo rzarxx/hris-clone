@@ -484,6 +484,7 @@ fun MainTabs(
     onMessage: (String) -> Unit = {},
 ) {
     // Isi tab menjadi sumber blur; bottom bar kaca mengambang di atasnya.
+    val scope = rememberCoroutineScope()
     val haze = remember { HazeState() }
     val pagerState = rememberPagerState(initialPage = tab.ordinal, pageCount = { MainTab.entries.size })
     val view = LocalView.current

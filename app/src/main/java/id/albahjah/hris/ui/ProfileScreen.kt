@@ -20,7 +20,6 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.weight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
@@ -30,7 +29,6 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Lock
-import androidx.compose.material.icons.filled.ContentCopy
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.ui.layout.ContentScale
@@ -153,7 +151,7 @@ fun ProfileContent(
                     horizontalArrangement = Arrangement.spacedBy(7.dp),
                 ) {
                     Text("NIPY ${me.nip}", style = figmaText(12, FontWeight.SemiBold, Hc.InkSoft))
-                    Icon(Icons.Filled.ContentCopy, contentDescription = null, tint = Hc.InkSoft, modifier = Modifier.size(14.dp))
+                    Icon(FigmaIcons.Copy, contentDescription = null, tint = Hc.InkSoft, modifier = Modifier.size(14.dp))
                 }
             }
             ProfileGroup("Kontak") {

@@ -63,11 +63,11 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.font.FontFeature
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
@@ -117,7 +117,7 @@ fun figmaText(size: Int, weight: FontWeight = FontWeight.Normal, color: Color = 
         fontFamily = Jakarta,
         fontSize = size.sp,
         fontWeight = weight,
-        fontFeatureSettings = FontFeature.tabularFigures().settings,
+        fontFeatureSettings = "\"tnum\"",
         color = color,
         lineHeight = lineHeight?.let { (size * it).sp } ?: TextUnit.Unspecified,
         letterSpacing = tracking.sp,
