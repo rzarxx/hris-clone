@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+# Kredensial layanan Google tidak boleh masuk repo.
+google-services.json
+*.keystore
+*.jks
+
+# Screenshot Paparazzi dirender di CI dan diunggah sebagai artefak, tidak disimpan di Git.
+app/src/test/snapshots/
